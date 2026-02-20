@@ -8,6 +8,7 @@ Agents
 
 Entities
 * Publishes actions (Forest -> chop wood)
+  * Note: all entities should publish a MoveTo action
 
 World
 * Is the container for all entities and agents
