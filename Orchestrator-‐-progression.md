@@ -12,7 +12,7 @@ Phase 1: Survival Camp
 
 Phase 2: Settlement
 * Trigger: 5 days
-* General
+* General - somehow this should be handled by the orchestrator???
   * Goals
     * 1 House for every agent
   * Actions
